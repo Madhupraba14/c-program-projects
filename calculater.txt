@@ -1,0 +1,42 @@
+#include <stdio.h>
+int main(){
+    int n1,n2;
+         int res;float volume, pi,radius;
+    printf("enter number n1:");
+    scanf("%d",&n1);
+    printf("enter number n2:");
+    scanf("%d",&n2);
+    printf("enter radius r:");
+    scanf("%f",&radius);
+    printf("1.addtion/n,2.subtraction/n,3.multiplication/n,4.divition/n,5.volume/n");
+    int choice;
+    printf("enter choice:");
+    scanf("%d",&choice);
+    if(choice==1)
+     { 
+        int res=n1+n2;
+       printf("result=%d",res);
+     }   
+    else if(choice==2){
+        res=n1-n2;
+        printf("result=%d",res);
+    }
+    else if(choice==3){
+        res=n1*n2;
+        printf("result=%d",res);
+    }
+    else if(choice==4){
+        res=n1/n2;
+        printf("result=%d",res);
+        
+    } 
+    else if(choice==5){
+        volume=4/3*3.14*('r'*'r'*'r');
+        printf("result=%d",volume);
+    }
+    else{
+      printf("invalid choice");
+     } 
+     
+     }
+    
