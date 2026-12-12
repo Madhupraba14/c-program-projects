@@ -1,0 +1,34 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<time.h>
+void OTP(){
+    int phone_no,attempt=2;
+    printf("enter phone_no:");
+    scanf("%d",&phone_no);
+    srand(time(0));
+    int otp=10000+rand()%9000;
+    printf("%d",otp);
+    printf(" OTP has sent to phone_no\n");
+    printf("OTP");
+    printf("enter OTP:\n");
+    while(attempt>0){
+    int user_OTP;
+    scanf("%d",&user_OTP);
+if(user_OTP==otp){
+    printf("enter new pass=\n");
+    int new_pass;
+    scanf("%d",&new_pass);
+    printf("reset pass successfully");
+    return;
+}
+else{ attempt--;
+    printf("wrong OTP");
+    printf("Attempt left: %d\n", attempt);
+    
+     OTP(); 
+    return;
+}}}
+        void main(){
+             OTP();
+        
+    }
