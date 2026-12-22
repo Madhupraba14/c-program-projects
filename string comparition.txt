@@ -1,0 +1,25 @@
+#include<stdio.h>
+#include<string.h>
+#include<stdbool.h>
+int main(){ 
+  char s1[100]="praba";
+  char s2[100]="madhupraba";
+  int len1=strlen(s1);
+  int len2=strlen(s2);
+  int flag=0;
+  for(int i=0;i<len1;i++){
+      for(int j=0;j<len2;j++)
+           if(s1[i]==s2[j]){
+             flag++;
+             break;
+           }  
+  }
+  if(flag==len1){
+      printf("true");
+  }         
+ else{
+     printf("false");
+ }           
+return 0;
+    
+}
