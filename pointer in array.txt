@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include<stdlib.h>
+int main()
+{    
+    int n=4;
+    
+    int *ptr=malloc(4*sizeof(int));
+    ptr[0]=10;
+    ptr[1]=20;
+    ptr[2]=98;
+    int *temp=realloc(ptr,5*(sizeof(int)));
+    temp[3]=80;
+    temp[4]=30;
+    printf("%d",*temp);
+    temp++;
+    printf("%d",*temp);
+}
